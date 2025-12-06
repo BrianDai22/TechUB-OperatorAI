@@ -27,7 +27,7 @@ How we know it worked:
 - **Tech Stack**: React + Vite + Context API + CSS Variables (no TypeScript, no backend)
 - **Approach**: High-fidelity prototype ("Wizard of Oz" - looks real, simulated logic)
 - **Data**: All external inputs mocked (OCR, Weather, AI responses = hardcoded)
-- **Platform**: Web app (tablet-friendly, dark mode kitchen aesthetic)
+- **Platform**: Web app (tablet-friendly, light mode professional aesthetic)
 
 ## Live Demo Requirements
 
@@ -37,7 +37,7 @@ How we know it worked:
 - **Predictable Behavior**: Same result every click, no randomness, fixed timings
 - **Crash-Proof Navigation**: Large click targets, clear feedback, no dead ends
 - **Rehearsable Flow**: Reset mechanism, scenario toggle, consistent state each run
-- **Projector-Ready**: Readable from back of room, dark theme, no scroll required
+- **Projector-Ready**: Readable from back of room, light theme (high contrast), no scroll required
 
 ## Demo Narrative: "The Viral Surge"
 
@@ -90,7 +90,7 @@ What we're NOT building for this demo:
 - Query Context7 (`mcp__context7__get-library-docs`) for React/Vite/Router patterns
 
 **For UI components:**
-- Use `frontend-design` skill for distinctive dark-mode kitchen aesthetic
+- Use `frontend-design` skill for clean, professional light-mode aesthetic (greenhouse dashboard inspiration)
 
 **For feature implementation:**
 - Use `/feature-dev:feature-dev` slash command
@@ -100,6 +100,19 @@ What we're NOT building for this demo:
 
 **Track progress:**
 - Use `TodoWrite` throughout implementation
+
+## Design Inspiration
+
+**Reference: Greenhouse Monitoring Dashboard**
+
+Key design elements to adopt:
+- **Layout**: 3-column (left metrics | center hero | right analytics)
+- **Cards**: White with subtle shadows, rounded corners, expand icons (↗)
+- **Metrics**: Large bold numbers with small gray labels
+- **Colors**: Soft gray background (#F5F5F5), white cards, green accents, red/orange alerts
+- **Status**: Color-coded (green=good, yellow=warning, red=critical)
+- **Progress**: Gradient-filled bars, dot-based timelines
+- **Typography**: Clean sans-serif, high contrast
 
 ## Context7 Library References
 

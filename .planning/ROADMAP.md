@@ -35,7 +35,7 @@ Build a high-fidelity demo of the "Kitchen OS" in 3 days for a 4-minute class pr
 ### Stress-Tested
 - [ ] Works on projector resolution
 - [ ] Readable from back of classroom
-- [ ] Dark theme reduces glare issues
+- [ ] Light theme with high contrast (greenhouse dashboard style)
 - [ ] No scroll required during demo (everything visible)
 
 ---
@@ -53,7 +53,7 @@ Build a high-fidelity demo of the "Kitchen OS" in 3 days for a 4-minute class pr
 ## Phase Details
 
 ### Phase 1: Foundation
-**Goal**: Runnable React app with dark kitchen aesthetic, routing, and mock data structure
+**Goal**: Runnable React app with clean light-mode aesthetic (greenhouse dashboard style), routing, and mock data structure
 **Depends on**: Nothing (first phase)
 **Day**: 1 (Morning)
 
@@ -64,17 +64,17 @@ Plans:
   - Context API for global state (scenario mode, current time simulation)
   - Mock data structure (inventory, prep list, stations, tickets)
 
-- [ ] **01-02: Kitchen Dark Theme + App Shell**
-  - CSS variables for dark kitchen palette
-  - Typography setup (distinctive, readable)
-  - App layout: sidebar nav + header + main content
+- [ ] **01-02: Light Theme + App Shell**
+  - CSS variables for light professional palette (soft grays, white cards, green accents)
+  - Typography setup (clean sans-serif, large metrics)
+  - App layout: 3-column (left metrics | center hero | right analytics)
   - Scenario toggle in header (Normal ↔ Surge Mode)
   - Demo reset button (hidden, keyboard shortcut)
 
 **Live Demo Checkpoint:**
 - App runs locally without errors
 - Can navigate between all 5 views
-- Dark theme looks good on projector
+- Light theme with card-based layout looks professional
 - Scenario toggle switches global state
 
 ---
@@ -227,7 +227,7 @@ Plans:
 | Risk | Mitigation |
 |------|------------|
 | Phase 4 takes too long | Day 3 buffer; can simplify animations |
-| Projector color issues | Test dark theme early; high contrast design |
+| Projector color issues | Test light theme early; high contrast design |
 | Demo flow feels rushed | Build "pause points" into each screen |
 | Nervous clicking breaks flow | Large buttons, forgiving UX |
 | Laptop issues | Export as static build, have backup on USB |
@@ -245,11 +245,12 @@ Plans:
 
 **For UI components:**
 ```
-Use frontend-design skill for distinctive dark kitchen aesthetic
-- High contrast
-- Large text
-- Touch-friendly targets
-- Projector-readable
+Use frontend-design skill for clean light-mode aesthetic (greenhouse dashboard inspiration)
+- Soft gray background, white cards, green accents
+- Large metric numbers with small labels
+- Card-based layout with subtle shadows
+- 3-column responsive layout
+- Color-coded status (green/yellow/red)
 ```
 
 **After each plan:**
